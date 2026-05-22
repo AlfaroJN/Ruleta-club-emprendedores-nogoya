@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Ruleta del Club</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- BOTON CONFIG -->
+    <button id="settingsBtn" class="settings-btn">
+        <i class="fa-solid fa-gear"></i>
+    </button>
+
+    <!-- PANEL -->
+    <div id="settingsPanel"
+         class="settings-panel hidden">
+
+        <h2>Premios</h2>
+
+        <!-- LISTA PREMIOS -->
+        <div id="prizeList"></div>
+
+        <hr>
+
+        <!-- AGREGAR -->
+        <h3>Agregar premio</h3>
+
+        <input type="text"
+               id="newPrizeName"
+               placeholder="Nombre del premio">
+
+        <input type="color"
+               id="newPrizeColor"
+               value="#ff4d4d">
+
+        <button id="addPrizeBtn">
+            Agregar premio
+        </button>
+
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="container">
+
+           <img
+         src="img/LogoDelClub.jpg"
+          alt="Logo del Club"
+         class="club-logo"
+         >
+         
+        <div class="wheel-container">
+
+            <!-- RULETA -->
+            <div class="wheel" id="wheel">
+
+                <canvas id="wheelCanvas"
+                        width="500"
+                        height="500">
+                </canvas>
+
+            </div>
+
+            <!-- FLECHA -->
+            <div class="pointer"></div>
+
+        </div>
+
+        <p class="spin-text">
+            Tocá la ruleta para girar
+        </p>
+
+    </div>
+
+    <!-- MODAL -->
+    <div id="prizeModal"
+         class="modal hidden">
+
+        <div class="modal-content">
+
+            <h2>🎊 ¡Ganaste! 🎊</h2>
+
+            <img id="prizeImage"
+                 class="hidden"
+                 src=""
+                 alt="Premio">
+
+            <p id="prizeText"></p>
+
+            <button id="closeModalBtn">
+                Cerrar
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
